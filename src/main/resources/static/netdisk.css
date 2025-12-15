@@ -1,0 +1,149 @@
+/* 网盘卡片样式 */
+.halo-netdisk-card {
+  margin: 20px 0;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: box-shadow 0.2s ease;
+}
+
+.halo-netdisk-card:hover {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.halo-netdisk-card-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #ffffff;
+}
+
+.halo-netdisk-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.halo-netdisk-card-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.halo-netdisk-card-title {
+  flex: 1;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+.halo-netdisk-card-source {
+  font-size: 12px;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 4px 12px;
+  border-radius: 12px;
+  white-space: nowrap;
+}
+
+.halo-netdisk-card-description {
+  padding: 12px 16px;
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.6;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.halo-netdisk-card-footer {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+  align-items: center;
+}
+
+.halo-netdisk-card-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 16px;
+  background: #3b82f6;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+  flex: 1;
+}
+
+.halo-netdisk-card-link:hover {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.halo-netdisk-card-copy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 16px;
+  background: #10b981;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  white-space: nowrap;
+}
+
+.halo-netdisk-card-copy:hover {
+  background: #059669;
+}
+
+.halo-netdisk-card-copy:active {
+  transform: scale(0.98);
+}
+
+.halo-netdisk-card-copy.copied {
+  background: #6b7280;
+}
+
+.halo-netdisk-card-copy.copied::after {
+  content: " ✓";
+  margin-left: 4px;
+}
+
+/* 移动端适配 */
+@media (max-width: 768px) {
+  .halo-netdisk-card-header {
+    flex-wrap: wrap;
+  }
+
+  .halo-netdisk-card-title {
+    width: 100%;
+    order: 1;
+  }
+
+  .halo-netdisk-card-source {
+    order: 2;
+  }
+
+  .halo-netdisk-card-footer {
+    flex-direction: column;
+  }
+
+  .halo-netdisk-card-link,
+  .halo-netdisk-card-copy {
+    width: 100%;
+  }
+}
+

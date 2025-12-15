@@ -1,0 +1,22 @@
+# Refer https://docs.halo.run/developer-guide/plugin/basics/manifest
+
+apiVersion: plugin.halo.run/v1alpha1
+kind: Plugin
+metadata:
+  # The name defines how the plugin is invoked, A unique name
+  name: netdisk
+spec:
+  enabled: true
+  requires: ">=2.21.0"
+  author:
+    name: ThemeNets
+    website: https://github.com/ThemeNets
+  logo: logo.png
+  homepage: https://github.com/ThemeNets/netdisk#readme
+  repo: https://github.com/ThemeNets/netdisk
+  issues: https://github.com/ThemeNets/netdisk/issues
+  displayName: "netdisk"
+  description: "netdisk - Halo 插件"
+  license:
+    - name: "GPL-3.0"
+      url: "https://github.com/ThemeNets/netdisk/blob/main/LICENSE"
